@@ -1,0 +1,19 @@
+{
+  "NP18 2LE": [
+    { "address": "119 Woodland Way, Southgate", "uprn": "UPRN001" },
+    { "address": "Flat 2 Woodland Way, Southgate", "uprn": "UPRN002" }
+  ],
+  "NP20 3BQ": [
+    { "address": "Electricity Sub Station 25m From", "uprn": "UPRN003" },
+    { "address": "Unit 4, Industrial Estate", "uprn": "UPRN004" }
+  ],
+  "NP19 9QQ": [
+    { "address": "10 Riverside Close", "uprn": "UPRN005" },
+    { "address": "12 Riverside Close", "uprn": "UPRN006" }
+  ],
+  "NP19 8NR": [
+    { "address": "Flat 1, Oak Apartments", "uprn": "UPRN007" },
+    { "address": "Flat 2, Oak Apartments", "uprn": "UPRN008" },
+    { "address": "Caretaker Office, Oak Apartments", "uprn": "UPRN009" }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "UPRN001": [
+    { "type": "Garden collection", "date": "Monday 25 March", "color": "green" },
+    { "type": "Recycling OLB", "date": "Monday 25 March", "color": "orange" },
+    { "type": "Domestic", "date": "Wednesday 27 March", "color": "black" },
+    { "type": "Sharps collection", "date": "Wednesday 27 March", "color": "yellow" }
+  ],
+
+  "UPRN002": [
+    { "type": "Recycling OLB", "date": "Tuesday 26 March", "color": "orange" },
+    { "type": "Domestic", "date": "Thursday 28 March", "color": "black" }
+  ],
+
+  "UPRN003": [],
+
+  "UPRN004": [
+    { "type": "Commercial Waste", "date": "Friday 29 March", "color": "black" }
+  ],
+
+  "UPRN005": [
+    { "type": "Garden collection", "date": "Monday 1 April", "color": "green" },
+    { "type": "Recycling OLB", "date": "Monday 1 April", "color": "orange" }
+  ],
+
+  "UPRN006": [
+    { "type": "Domestic", "date": "Wednesday 3 April", "color": "black" }
+  ],
+
+  "UPRN007": [
+    { "type": "Recycling OLB", "date": "Thursday 4 April", "color": "orange" },
+    { "type": "Domestic", "date": "Thursday 4 April", "color": "black" }
+  ],
+
+  "UPRN008": [],
+
+  "UPRN009": [
+    { "type": "Sharps collection", "date": "Friday 5 April", "color": "yellow" }
+  ]
+}
